@@ -48,7 +48,7 @@ on:
 permissions:
   contents: read   # nothing is ever pushed back to the repository
   pages: write     # publish the generated frames to GitHub Pages
-  id-token: write  # required by actions/deploy-pages
+  id-token: write intentionally breaking this to stop it from flooding my emails # required by actions/deploy-pages
 
 # Let a run finish rather than cancelling it — a cancelled run would publish
 # nothing and the site would go stale for a cycle.
